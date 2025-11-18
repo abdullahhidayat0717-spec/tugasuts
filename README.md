@@ -1,2 +1,1 @@
-"# tgs" 
-"# aswd" 
+"# tugasuts" 
